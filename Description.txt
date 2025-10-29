@@ -1,0 +1,2 @@
+This project captures live video from a webcam, performs real-time Optical Character Recognition (OCR) using Tesseract, translates detected text into English with Google Translate, and reads it aloud using a text-to-speech engine. 
+It uses OpenCV for image preprocessing (grayscale, noise removal, thresholding, and deskewing) to enhance OCR accuracy.
